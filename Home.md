@@ -1,6 +1,6 @@
 ## Welcome to the _gevolution_ wiki pages
 
-**Announcement:** the first _gevolution_ users & developers meeting will be held at the Department of Theoretical Physics of the University of Geneva (Switzerland) on January 15th and 16th, 2018. This event aims to bring together users and developers of the code to discuss their experiences and projects, and to provide feedback on code development.
+**Announcement:** the second _gevolution_ users & developers meeting will be hosted by the Astronomy Unit of Queen Mary University of London (UK) on May 7th and 8th, 2019. This event aims to bring together users and developers of the code to discuss their experiences and projects, and to provide feedback on code development.
 
 To this end participants are encouraged to give short informal presentations (20min) that should convey:
 
@@ -11,6 +11,6 @@ To this end participants are encouraged to give short informal presentations (20
 
 Each presentation could be followed by a short (10min) discussion.
 
-The tentative program has the presentations and discussions on Monday 15th, and Tuesday 16th to be a "coding day" where participants can discuss their actual implementation with the present developers or other participants. We might conclude with a short progress summary. The program will be finalized once we know the list of participants.
+Following the same structure as the previous meeting, the tentative program has the presentations and discussions on Tuesday 7th, and Wednesday 8th to be a "coding day" where participants can discuss their actual implementation with the present developers or other participants. As additional highlight, we anticipate the release of v1.2 of _gevolution_ to coincide with the meeting. The program will be finalised once we know the list of participants.
 
-This being an informal meeting there are no registration fees but every participant is responsible for their own travel arrangements. To register, please send an email with your name and the title of your presentation to gevolution@unige.ch by December 1st, 2017. We will be in touch with further details shortly thereafter.
+This being an informal meeting there are no registration fees but every participant is responsible for their own travel arrangements. To register, please send an email with your name and the title of your presentation to gevolution@unige.ch by March 31st, 2019. We will be in touch with further details shortly thereafter.
