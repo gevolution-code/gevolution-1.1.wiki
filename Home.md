@@ -11,6 +11,6 @@ To this end participants are encouraged to give short informal presentations (20
 
 Each presentation could be followed by a short (10min) discussion.
 
-Following the same structure as the [previous meeting](https://github.com/gevolution-code/gevolution-1.1/wiki/1st-users-&-developers-meeting), the tentative program has the presentations and discussions on Tuesday 7th, and Wednesday 8th to be a "coding day" where participants can discuss their actual implementation with the present developers or other participants. As additional highlight, we anticipate the release of v1.2 of _gevolution_ to coincide with the meeting. The program will be finalised once we know the list of participants.
+Following the same structure as the [previous meeting](https://github.com/gevolution-code/gevolution-1.1/wiki/1st-users-&-developers-meeting), the tentative programme has the presentations and discussions on Tuesday 7th, and Wednesday 8th to be a "coding day" where participants can discuss their actual implementation with the present developers or other participants. As additional highlight, we anticipate the release of v1.2 of _gevolution_ to coincide with the meeting. The programme will be finalised once we know the list of participants.
 
 This being an informal meeting there are no registration fees but every participant is responsible for their own travel arrangements. To register, please send an email with your name and the title of your presentation to gevolution@unige.ch by March 31st, 2019. We will be in touch with further details shortly thereafter.
